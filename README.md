@@ -2,6 +2,8 @@
 
 **Save the exact passage, keep it on your computer, use it with any AI.**
 
+![Saving a passage from a Wikipedia article with Locus, then copying it with its source from the side panel](docs/demo.gif)
+
 Locus is a local-first research memory. While you read, you save the exact passages you'll need later. Each save keeps where it came from (title, author, date, a link back to the exact spot), so you can find it again, reopen the page at that passage, and paste it into an AI chat or a draft with its sources attached. There's no account and nothing leaves your computer.
 
  It's a work in progress: right now the Chrome extension works on its own, and the Windows companion app (which adds MCP access for AI tools like Claude Desktop) comes later.
@@ -19,7 +21,18 @@ Locus is a local-first research memory. While you read, you save the exact passa
 - **Link warnings.** Library proxy and session links (the kind that stop working after you sign out) get a warning and a field to paste a permalink or DOI link.
 - **Export and import.** The whole library as one JSON file.
 
-## Getting started
+## Install
+
+Locus isn't on the Chrome Web Store yet. To try it:
+
+1. Download [`locus-v0.1.0.zip`](https://github.com/mercyy1/locus/releases/download/v0.1.0/locus-v0.1.0.zip) from the [releases page](https://github.com/mercyy1/locus/releases) and unzip it.
+2. Go to `chrome://extensions` and turn on **Developer mode** (top right).
+3. Click **Load unpacked** and pick the unzipped folder.
+4. Pin Locus from the puzzle-piece menu so the icon is easy to reach.
+
+You'll need Chrome 116 or newer. Chrome loads Locus from that folder, so keep it somewhere you won't delete it.
+
+## Build it yourself
 
 You'll need Node.js 20 or newer and Chrome 116 or newer.
 
