@@ -17,7 +17,7 @@ The extension covers most of milestone 1 in the build plan (capture, storage and
 
 ## Known issues
 
-- **"Save this page" in the side panel doesn't work on its own.** Chrome doesn't treat a click inside the side panel as invoking the extension, so `activeTab` isn't granted ([Chromium extensions group thread](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/DET2SXCFnDg)). The button now explains to use right-click or <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> instead. See the open decision below.
+- **"Save this page" in the side panel doesn't work on its own.** Chrome doesn't treat a click inside the side panel as invoking the extension, so `activeTab` isn't granted ([Chromium extensions group thread](https://groups.google.com/a/chromium.org/g/chromium-extensions/c/DET2SXCFnDg)). The button now explains to use right-click or <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> instead.
 - **Pressing the shortcut with nothing selected** only shows an amber "!" on the toolbar icon, with no message on the page.
 - **Exact-spot links can miss** if the page changes, or if the passage spans very different parts of the page (like a table and a paragraph). The page then opens at the top, and the saved copy still has the passage.
 - **Not tested in the real context menu / shortcut flow by automation.** The browser tests run the same page script and background code, but Playwright can't click Chrome's right-click menu. A quick manual pass is worth doing after loading the extension.

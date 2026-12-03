@@ -80,7 +80,7 @@ extension/
 
 ## Status and what's next
 
-See [STATUS.md](STATUS.md) for what's unfinished, what's known to be broken, and the decisions still open.
+See [STATUS.md](STATUS.md) for what's unfinished and what's known to be broken.
 
 ## Author
 
